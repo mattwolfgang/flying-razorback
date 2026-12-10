@@ -236,6 +236,7 @@ func _fill_sfx() -> void:
 func _exit_tree() -> void:
 	if _sfx_player != null:
 		_sfx_player.stop()
+		_sfx_player.stream = null
 	_pb = null
 
 

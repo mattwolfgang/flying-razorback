@@ -18,6 +18,8 @@ Your best score is kept locally between sessions.
 
 ## Installing
 
+### Linux
+
 Download the latest `FlyingRazorback-<version>-x86_64.AppImage` from the
 [Releases](https://github.com/mattwolfgang/flying-razorback/releases) page,
 make it executable, and run it:
@@ -39,10 +41,21 @@ The AppImage runs on any mainstream 64-bit Linux distribution (X11 or XWayland,
 no root or installation needed). Keep the file wherever you like, e.g.
 `~/Applications`, and launch it from there.
 
+### Windows
+
+Download `flying-razorback.exe` from the
+[Releases](https://github.com/mattwolfgang/flying-razorback/releases) page.
+The build is unsigned, so Windows SmartScreen may intervene. Verify the
+download first — the release notes carry a SHA-256 checksum; compare it with
+`certutil -hashfile flying-razorback.exe SHA256` — and when it matches,
+click **More info** → **Run anyway**.
+
 ## Building from source
 
 You need [Godot](https://godotengine.org/) 4.3 or newer (tested with 4.7.2)
-plus the Linux export templates:
+plus the export templates for the targets you build. Windows exports were
+tested with 4.7.2; on 4.3, embedding the exe icon and metadata on a
+non-Windows host additionally requires `rcedit` or Wine.
 
 ```sh
 mkdir -p build
@@ -51,6 +64,9 @@ godot --headless --export-release "Linux" build/flying-razorback.x86_64
 ```
 
 Or open the project in the Godot editor and export via **Project → Export…**.
+
+The `Windows` preset builds a self-contained `flying-razorback.exe` the same
+way (`--export-release "Windows"`).
 
 ## License
 
