@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B2A4A"/>
+      <stop offset="0.55" stop-color="#5D4E7B"/>
+      <stop offset="1" stop-color="#C9784E"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect x="8" y="8" width="240" height="240" rx="48"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="8" y="8" width="240" height="240" fill="url(#sky)"/>
+    <rect x="8" y="196" width="240" height="52" fill="#2E6F40"/>
+    <rect x="8" y="196" width="240" height="4" fill="#FFFFFF"/>
+    <!-- trailing feathers -->
+    <circle cx="62" cy="140" r="4" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="48" cy="126" r="3" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="54" cy="154" r="3" fill="#9D2235" opacity="0.8"/>
+    <g transform="rotate(-8 128 118)">
+      <!-- far wing -->
+      <polygon points="112,98 92,66 108,54 128,76 122,94" fill="#D1D1DB" stroke="#1C1C1E" stroke-width="3"/>
+      <!-- tail curl -->
+      <polyline points="76,116 62,106 66,118 56,120 68,128" fill="none" stroke="#7A1A29" stroke-width="6" stroke-linecap="round"/>
+      <!-- body -->
+      <ellipse cx="122" cy="122" rx="52" ry="32" fill="#9D2235" stroke="#1C1C1E" stroke-width="4"/>
+      <!-- shoulder and belly shading -->
+      <ellipse cx="106" cy="116" rx="24" ry="16" fill="#7A1A29"/>
+      <ellipse cx="126" cy="138" rx="30" ry="11" fill="#7A1A29"/>
+      <!-- bristle ridge -->
+      <polygon points="100,94 106,82 112,94" fill="#1C1C1E"/>
+      <polygon points="114,90 120,78 126,90" fill="#7A1A29"/>
+      <polygon points="128,90 134,78 140,90" fill="#1C1C1E"/>
+      <!-- tucked legs -->
+      <polygon points="104,148 116,148 114,162 104,160" fill="#1C1C1E"/>
+      <polygon points="130,148 142,148 140,162 130,160" fill="#1C1C1E"/>
+      <!-- head, snout, nose -->
+      <ellipse cx="168" cy="112" rx="22" ry="18" fill="#9D2235" stroke="#1C1C1E" stroke-width="4"/>
+      <ellipse cx="188" cy="108" rx="12" ry="10" fill="#7A1A29" stroke="#1C1C1E" stroke-width="3"/>
+      <ellipse cx="194" cy="108" rx="6" ry="7" fill="#5E1520"/>
+      <circle cx="192" cy="105" r="1.6" fill="#1C1C1E"/>
+      <circle cx="196" cy="110" r="1.6" fill="#1C1C1E"/>
+      <!-- ear -->
+      <polygon points="158,98 166,78 176,96" fill="#7A1A29" stroke="#1C1C1E" stroke-width="3"/>
+      <!-- eye and brow -->
+      <circle cx="170" cy="104" r="7" fill="#FFFFFF"/>
+      <circle cx="172" cy="104" r="3.4" fill="#1C1C1E"/>
+      <polygon points="162,96 178,99 176,104 162,101" fill="#1C1C1E"/>
+      <!-- tusks -->
+      <polygon points="184,120 190,112 194,116 188,124" fill="#FFFFFF"/>
+      <polygon points="176,124 181,117 184,120 179,127" fill="#FFFFFF"/>
+      <!-- near wing -->
+      <polygon points="118,100 96,62 114,48 138,72 130,94" fill="#FFFFFF" stroke="#1C1C1E" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
