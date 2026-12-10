@@ -50,6 +50,15 @@ download first — the release notes carry a SHA-256 checksum; compare it with
 `certutil -hashfile flying-razorback.exe SHA256` — and when it matches,
 click **More info** → **Run anyway**.
 
+### Android
+
+Download `flying-razorback.apk` from the
+[Releases](https://github.com/mattwolfgang/flying-razorback/releases) page and
+sideload it — if Android asks, allow installs from the app you open the file
+with. The APK is signed with the maintainer's release key; it needs a
+64-bit ARM (ARM64) device with OpenGL ES 3.0 running Android 7.0+ (API 24),
+and is portrait-only.
+
 ## Building from source
 
 You need [Godot](https://godotengine.org/) 4.3 or newer (tested with 4.7.2)
@@ -67,6 +76,11 @@ Or open the project in the Godot editor and export via **Project → Export…**
 
 The `Windows` preset builds a self-contained `flying-razorback.exe` the same
 way (`--export-release "Windows"`).
+
+The `Android` preset builds an unsigned APK (`--export-release "Android"`);
+sign it with `zipalign` + `apksigner` from the Android build-tools and a
+keystore of your own. Godot reads the Android SDK and JDK paths from its
+editor settings, not from the project.
 
 ## License
 
