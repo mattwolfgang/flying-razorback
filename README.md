@@ -59,6 +59,17 @@ with. The APK is signed with the maintainer's release key; it needs a
 64-bit ARM (ARM64) device with OpenGL ES 3.0 running Android 7.0+ (API 24),
 and is portrait-only.
 
+### macOS
+
+Download `flying-razorback-macos.zip` from the
+[Releases](https://github.com/mattwolfgang/flying-razorback/releases) page,
+unzip it, and move `Flying Razorback.app` wherever you keep apps (e.g.
+`~/Applications`). The build is a universal binary (Apple Silicon and Intel)
+and ad-hoc signed, but **not** notarized. Verify the SHA-256 from the release
+notes first (`shasum -a 256 flying-razorback-macos.zip`), then try to launch:
+macOS will block it, so open **System Settings → Privacy & Security** and
+click **Open Anyway**.
+
 ## Building from source
 
 You need [Godot](https://godotengine.org/) 4.3 or newer (tested with 4.7.2)
@@ -76,6 +87,11 @@ Or open the project in the Godot editor and export via **Project → Export…**
 
 The `Windows` preset builds a self-contained `flying-razorback.exe` the same
 way (`--export-release "Windows"`).
+
+The `macOS` preset builds a universal `.app` zip (`--export-release "macOS"`),
+signed with Godot's built-in ad-hoc signer (`codesign/codesign=1`). Developer
+ID signing and notarization need an Apple Developer certificate; Godot can
+drive `rcodesign` for that from any host.
 
 The `Android` preset builds an unsigned APK (`--export-release "Android"`);
 sign it with `zipalign` + `apksigner` from the Android build-tools and a
